@@ -16,7 +16,7 @@ LYRICS = [
     (36,  "I can't read you"),
     (41,  "but if you want"),
     (45,  "the pleasure's all mine"),
-    (49,  "isthisgood?"),
+    (49,  "bagsbyclairolover"),
 ]
 
 BOX_W, BOX_H = 300, 250
